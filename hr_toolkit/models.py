@@ -95,7 +95,7 @@ class Department:
     def _validate(seq:Sequence[object])->None: 
         # 独立的原因，如有setter功能（只设getter)或 整体清除并添加数据，可复用；add_es也可复用;
         #_validate：这是department自己的辅助函数，外部别依赖它
-        # 只校验，不反悔函数，返回None
+        # 只校验，不返回函数，返回None
         if not isinstance(seq,list):
             raise FieldTypeError(f"employees必须是list,收到{type(seq).__name__}")
         for i,e in enumerate(seq):

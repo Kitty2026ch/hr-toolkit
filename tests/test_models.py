@@ -27,10 +27,9 @@ datetime转为date;"%Y-%m-%d"和"%Y/%m/%d"转为date;字符串不能转为date�
     pytest test_employee.py -v (or -q)
     
 """
-from __future__ import annotations  #必须在第一行
-from hw_pydantic import parse_date,Employee,Department,InvalidSalaryError,MissingFieldError,FieldTypeError,FieldValueError
+
+from hr_toolkit.models import parse_date,Employee,Department,InvalidSalaryError,MissingFieldError,FieldTypeError,FieldValueError
 from datetime import datetime,date
-from dataclasses import FrozenInstanceError
 import math
 import pytest
 import re
