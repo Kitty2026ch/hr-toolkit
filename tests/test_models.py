@@ -28,7 +28,7 @@ datetime转为date;"%Y-%m-%d"和"%Y/%m/%d"转为date;字符串不能转为date�
     
 """
 
-from hr_toolkit.models import parse_date,Employee,Department,InvalidSalaryError,MissingFieldError,FieldTypeError,FieldValueError
+from hr_toolkit import parse_date,Employee,Department,InvalidSalaryError,MissingFieldError,FieldTypeError,FieldValueError
 from datetime import datetime,date
 import math
 import pytest
